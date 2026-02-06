@@ -22,7 +22,7 @@ curl --location --globoff '{{baseUrl}}/api/v1/system/status' \
 --header 'Accept: application/json'
 ```
 
-## GET system/status näidisvastus otseliidestujana, kui süsteem töötab
+**Näidisvastus otseliidestujana, kui süsteem töötab**
 
 ```http
 HTTP 200
@@ -43,7 +43,7 @@ curl --location --globoff '{{baseUrl}}/api/v1/system/status' \
 --header 'Accept: application/json'
 ```
 
-## GET system/status näidisvastus liidestumisel platvormiteenusepakkuja kaudu, kui süsteem töötab
+**Näidisvastus liidestumisel platvormiteenusepakkuja kaudu, kui süsteem töötab**
 
 ```http
 HTTP 200
