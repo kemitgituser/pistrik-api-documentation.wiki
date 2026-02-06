@@ -59,20 +59,3 @@ PISTRIK on x-tee kaudu omakorda liidestatud:
 - **Keskkonnaotsuste infosüsteemist (KOTKAS)** päritakse jäätmealaste keskkonnalubade ja jäätmekäitluskohtade andmeid
 
 PISTRIKu API-ga liidestumiseks saatekirjade andmete edastamiseks PISTRIKusse tuleb liidestuvas infosüsteemis võtta reeglina kasutusele äriregistri ja aadressiandmete andmed, et ühed ja samad andmed oleksid kasutusel nii liidestuvas infosüsteemis kui ka PISTRIKus.
-
-
-# Sisukord
-
-## Üldine
-* [OpenAPI kirjeldus](OpenAPI-kirjeldus) - API teenuste OpenAPI kirjelduse allalaadimine
-* [Autentimine](Autentimine) - Autentimine, API võtmed, serdid ja privaatvõtmed mTLS ühenduses
-* [Kiirjuhend](Kiirjuhend) - Esimene API päring, ühised andmeväljad, päringute limiidid, baseUrl selgitus
-
-## Äriloogika ja andmemudelid
-...
-
-## API teenuste dokumentatsioon
-...
-
-## Täiendav info
-* [Veateated](Veateated) - X-tee ja API veateated
