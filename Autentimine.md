@@ -94,3 +94,5 @@ Selleks, et klientrakendus saaks kontrollida turvaserveri identiteeti on kasutus
 ```bash
 openssl s_client -connect $consumerSecurityServerUrl:443 < /dev/null | sed -ne '/-----BEGIN CERTIFICATE-----/,/-----END CERTIFICATE-----/p' > security_server_certificate.pem
 ```
+> [!IMPORTANT]
+> Ülaltoodud `openssl`käsus paikneva turvaserveri aadressi `$consumerSecurityServerUrl` alguses ei tohi olla protokolli `https` osa.
