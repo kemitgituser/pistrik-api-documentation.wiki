@@ -47,7 +47,7 @@ PISTRIKuga liidestumiseks on mitmeid erinevaid viise:
 Samaaegselt võivad ühel ettevõttel olla kasutusel ka rohkem kui üks liidestumisviis, näiteks kui ettevõttel platsitoiminguid teostatakse vähe siis need sisestatakse käsitsi PISTRIKu iseteeninduskeskkonda. Kui ettevõte teeb ka nt KOJV vedu ja selleks on loodud ettevõttesisene infosüsteem, milles saatekirjad algselt koostatakse siis saatekirjade andmete edastamiseks PISTRIKusse liidestatakse ettevõttesisene süsteem otseliidestusega PISTRIKuga. Samas võib esineda ka juhtumeid, kus lisaks eelpool toodule mingi kindel saatekirjade voog kajastatakse platvormiteenuse infosüsteemis siis selles andmete edastamine PISTRIKusse toimub läbi platvormiteenuse liidestuse. Seega PISTRIK iseeenesest toetab ühe ettevõtte kohta samaaegselt kõiki kolme liidestusviisi, lihtsalt igas liidestuses kasutatakse erinevat API autentimisvõtit.
 
 Alloleval PISTRIKuga liidestumise kontekstidiagrammil on kajastatud kolm erinevat liidestumisviisi ja ühtlasi on välja toodud ka ülejäänud olulise tähtsusega infosüsteemid nagu äriregister, aadressiandmete süsteem (ADS), elektrooniline mereinfosüsteem (EMDE) ja Keskkonnaotsuste infosüsteem (KOTKAS).
-![PISTRIKu liidestumismustrid](images/pistrik-context.png)
+![PISTRIKu liidestumismustrite konteksti diagramm](images/pistrik-context.png)
 
 Joonisel on komponentide vahelistes loogilistes sõltuvustes kajastatud kuuli ja pesaga tähistust (_ball-and-socket notation_) tuntud ka kui nn pulgakommi notatsioon. Sõltuvust tuleks tõlgendada selliselt, et komponent, mille poolt on pulgakomm välja suunatud pakub (pulgakommi) teisele poolele ehk tarbijale (poolring/pesa/kauss) teenust/andmeid. Näiteks äriregister ja ADS pakuvad PISTRIKule ning ettevõtete infosüsteemidele vajalikke juriidiliste isikute ning aadressiandmeid. PISTRIK omakorda pakub turvaserveri kaudu tarbitavaid REST API teenuseid ja lisaks ka veebibrauseris tarbitavat iseteeninduskeskkonda.
 PISTRIKu API-ga liidestumiseks saatekirjade andmete edastamiseks PISTRIKusse tuleb liidestuvas infosüsteemis võtta reeglina kasutusele äriregistri ja aadressiandmete andmed, et ühed ja samad andmed oleksid kasutusel nii liidestuvas infosüsteemis kui ka PISTRIKus.
@@ -59,3 +59,9 @@ PISTRIK on x-tee kaudu omakorda liidestatud:
 - **Keskkonnaotsuste infosüsteemist (KOTKAS)** päritakse jäätmealaste keskkonnalubade ja jäätmekäitluskohtade andmeid
 
 PISTRIKu API-ga liidestumiseks saatekirjade andmete edastamiseks PISTRIKusse tuleb liidestuvas infosüsteemis võtta reeglina kasutusele äriregistri ja aadressiandmete andmed, et ühed ja samad andmed oleksid kasutusel nii liidestuvas infosüsteemis kui ka PISTRIKus.
+
+
+# Sisukord
+
+## Üldine
+[OpenAPI kirjeldus](openapi-description) | API teenuste OpenAPI kirjelduse allalaadimine
