@@ -64,4 +64,4 @@ PISTRIKu API-ga liidestumiseks saatekirjade andmete edastamiseks PISTRIKusse tul
 # Sisukord
 
 ## Üldine
-[OpenAPI kirjeldus](openapi-description) | API teenuste OpenAPI kirjelduse allalaadimine
+[OpenAPI kirjeldus](OpenAPI-kirjeldus) | API teenuste OpenAPI kirjelduse allalaadimine

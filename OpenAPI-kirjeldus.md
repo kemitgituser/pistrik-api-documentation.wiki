@@ -1,5 +1,5 @@
 ---
-title: API teenuste OpenAPI kirjeldus
+API teenuste OpenAPI kirjeldus
 ---
 
 # API teenuste OpenAPI kirjeldus
