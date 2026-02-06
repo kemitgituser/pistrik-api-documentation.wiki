@@ -3,7 +3,7 @@
 API teenused on publitseeritud x-teel Keskkonnaameti alamsüsteemi "**[kotkas-pistrik](https://www.x-tee.ee/et/service-catalog/xroadservice/services/436420201/70008658/kotkas-pistrik/EE-TEST/-)**" all. 
 
 Liidestumiseks tasub hetkel kasutada TEST x-tee teenuseid: `ee-test/GOV/70008658/kotkas-pistrik/xroadservice/`
-> [!important]
+> [!IMPORTANT]
 > Toodangu keskkonna teenused on plaanis publitseerida 2026.a. IV kvartalis.
 
 API teenuste nn **masinloetav** kirjeldus on koostatud OpenAPI v3 kirjeldusena. 
@@ -162,7 +162,7 @@ curl --location 'https://example-consumer-security-server.ee/r1/ee-test/GOV/7000
 ```
 
 ## OpenAPI kirjelduse allalaadimine PISTRIKu iseteeninduskeskkonnast
-> [!important]
+> [!IMPORTANT]
 > Soovitame OpenAPI kirjeldus alla laadida x-tee kataloogist või turvaserverist, kuna siis lisatakse kirjeldusse x-tee spetsiifilised päised (nt `X-Road-Client`, `X-Road-Id` jne). PISTRIKu iseteeninduskeskkonnas saab küll OpenAPI kirjelduse samuti alla laadida, kuid sellisel juhul puuduvad kirjelduses x-tee päised.
 
 PISTRIKu iseteeninduskeskkonnast saab nii autentimata kui autenditud kasutaja teenusekirjeldust:
