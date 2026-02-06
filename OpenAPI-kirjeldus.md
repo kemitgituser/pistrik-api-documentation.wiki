@@ -1,7 +1,3 @@
----
-API teenuste OpenAPI kirjeldus
----
-
 # API teenuste OpenAPI kirjeldus
 
 API teenused on publitseeritud x-teel Keskkonnaameti alamsüsteemi "**[kotkas-pistrik](https://www.x-tee.ee/et/service-catalog/xroadservice/services/436420201/70008658/kotkas-pistrik/EE-TEST/-)**" all. 
