@@ -65,4 +65,5 @@ PISTRIKu API-ga liidestumiseks saatekirjade andmete edastamiseks PISTRIKusse tul
 
 ## Üldine
 [OpenAPI kirjeldus](OpenAPI-kirjeldus) | API teenuste OpenAPI kirjelduse allalaadimine
+
 [Autentimine.md](Autentimine)| Autentimine, API võtmed, serdid ja privaatvõtmed mTLS ühenduses
