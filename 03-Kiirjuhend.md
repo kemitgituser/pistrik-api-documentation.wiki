@@ -72,7 +72,7 @@ Järgnevalt on selgitatud PISTRIKu API x-tee päringute andmevälju, mis kohaldu
 *Platvormiteenuse pakkuja vahendusel liidestumise korral kohustuslik
 
 ## baseUrl-i komponendid
-Tulenevalt [x-tee REST sõnumiprotokollist](https://github.com/nordic-institute/X-Road/blob/develop/doc/Protocols/pr-rest_x-road_message_protocol_for_rest.md#41-rest-interface) koosneb baseUrl järgmistest osadest:
+Tulenevalt [x-tee REST sõnumiprotokollist](https://github.com/nordic-institute/X-Road/blob/develop/doc/Protocols/pr-rest_x-road_message_protocol_for_rest.md#41-rest-interface) koosneb `baseUrl järgmistest osadest:
 ```
 {{consumerSecurityServerUrl}}/{{restProtocolVersion}}/{{xRoadInstance}}/{{serviceMemberClass}}/{{serviceMemberCode}}/{{serviceSubsystemCode}}/{{serviceCode}}
 ```
