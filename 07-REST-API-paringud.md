@@ -19,7 +19,7 @@ PISTRIKu poolt pakutavad teenused on jaotatud loogilistesse gruppidesse:
 | **system**    | PISTRIKu ärifunktsionaalsusega otseselt mitte seotud REST teenused (nt /status)                       |
 
 ## Teenuste OpenAPI kirjeldused
-Teenuste OpenAPI kirjelduste allalaadimisvõimalused on pikemalt lahti kirjutatud ([OpenAPI kirjeldus](06-OpenAPI-kirjeldus))
+Teenuste OpenAPI kirjelduste allalaadimisvõimalused on pikemalt lahti kirjutatud lehel: [OpenAPI kirjeldus](06-OpenAPI-kirjeldus)
 
 ## Teenuste näidispäringud ja -vastused Postmanis
 PISTRIKu poolt pakutavate REST API üksikute teenuste detailsed kirjeldused koos näidispäringute ja -vastustega on loodud Postmani tarkvara baasil. Käesolevas WIKIs neid pole dubleerivalt kirjeldatud, et vältida muudatusi mitmes erinevas kohas.
