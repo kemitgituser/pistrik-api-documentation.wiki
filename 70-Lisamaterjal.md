@@ -174,3 +174,30 @@ curl --location 'https://example-consumer-security-server.ee/r1/ee-test/GOV/7000
   ]
 }
 ```
+
+# PISTRIKu väliste andmekogude avaandmed
+Käesolevas peatükis on toodud viited andmekogude avaandmete teenustele, millest PISTRIK andmeid tarbib või mida on võimalik PISTRIKuga liidestuvas infosüsteemis kasutada
+
+## Välismaiste organisatsioonide andmed (VEIS)
+VEIS-is (Välisriikide ja rahvusvaheliste organisatsioonide esinduste, rahvusvaheliste organisatsioonide ja rahvusvahelise kokkuleppega loodud institutsioonide ning nende isikkoosseisu andmekogus) registreeritud organisatsioonide, saatkondade ja esinduste andmed on kättesaadavad:
+* [https://opendata.vm.ee/saatkonnad.xml](https://opendata.vm.ee/saatkonnad.xml)   
+* [https://opendata.vm.ee/esindused.xml](https://opendata.vm.ee/esindused.xml)
+* [https://opendata.vm.ee/organisatsioonid.xml](https://opendata.vm.ee/organisatsioonid.xml) 
+
+## Eesti äriregistri andmed (ARIREG)
+### Äriregistri autocomplete API teenus
+Autocomplete, ehk automaatne ettevõtja nimede täitmine, tagastab vastuseks sisestatud sümbolitele vastava kehtiva ärinimede ning registrikoodide loetelu.
+Autocomplete tagastab maksimaalselt 10 esimest vastust, järjestatult ettevõtte normaliseeritud kehtiva ärinime järgi.
+Lisainfo autocomplete teenuse kohta:
+* [https://avaandmed.ariregister.rik.ee/et/ariregistri-avaandmete-api/autocomplete-teenus](https://avaandmed.ariregister.rik.ee/et/ariregistri-avaandmete-api/autocomplete-teenus)
+
+### Äriregistri allalaaditavad avaandmed
+Äriregistri avaandmete allalaadimisvõimaluste kohta saab lisainfot:
+* [https://avaandmed.ariregister.rik.ee/et/avaandmete-allalaadimine](https://avaandmed.ariregister.rik.ee/et/avaandmete-allalaadimine)
+
+## Aadressiandmed (ADS)
+PISTRIKus kasutatakse pealelaadimis- ja mahalaadimiskoha aadressiväljas tippimise peale kasutajale pakutavate aadresside teenusena In-ADS-i gazetteer API teenust.
+In-ADS-i ja gazetteer teenuse lisainfot leiab:
+* [https://inaadress.maaamet.ee/generaator/](https://inaadress.maaamet.ee/generaator/)
+
+PISTRIKus kasutatava gazetteer teenuse päringu URL: `https://inaadress.maaamet.ee/inaadress/gazetteer?app=PISTRIK&results=10&unik=0&address={userTypedAddress}`
