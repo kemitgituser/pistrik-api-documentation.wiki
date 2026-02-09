@@ -24,7 +24,7 @@ Teenuste OpenAPI kirjelduste allalaadimisvõimalused on pikemalt lahti kirjutatu
 ## Teenuste näidispäringud ja -vastused Postmanis
 PISTRIKu poolt pakutavate REST API üksikute teenuste detailsed kirjeldused koos näidispäringute ja -vastustega on loodud Postmani tarkvara baasil. Käesolevas WIKIs neid pole dubleerivalt kirjeldatud, et vältida muudatusi mitmes erinevas kohas.
 
-PISTRIKu Postmani ressursid on avalikult kättesadavad **ToDo! URL**
+PISTRIKu Postmani ressursid on avalikult kättesadavad 'workspace:' [https://www.postman.com/pistrik/pistrik-public/](https://www.postman.com/pistrik/pistrik-public/)
 
 Lisaks on Postmani `workspace` lingitud käesoleva GitHubi repoga, seega on kõik Postmani ressursid (sh muudatused) nähtavad ka käesolevas `GIT repos`[kemitgituser/pistrik-api-documentation repos](https://github.com/kemitgituser/pistrik-api-documentation)
 **ToDo!**
