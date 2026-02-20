@@ -111,5 +111,12 @@ Kalendriaastas koostatakse Eestis siseriiklike jäätmeveo saatekirju üle 100 0
 
 Tehniline lahendus peab olema standardiseeritud ning kasutatav enamlevinud tehnoloogilistel platvormidel.
 
-
 > Eelnevaid vajadusi ja piiranguid arvesse võttes jõuti seisukohale, et saatekirja unikaalne identifikator peab põhinema: UUIDv7 ([RFC-9562](https://www.rfc-editor.org/rfc/rfc9562.html#uuidv7)).
+
+#### Lisainfot UUIDv7 kohta
+
+- UUIDv7 ülevaade: https://uuid7.com
+- RFC-9562: https://www.rfc-editor.org/rfc/rfc9562.html#uuidv7
+
+### UUIDv7 puudus
+UUIDv7 peamiseks puuduseks on arvestatav keerukus täispika saatekirja väärtuse edastamine inimeste vahelises suhtluses. Kuid selle lahenduseks on näiteks PISTRIKu kasutajaliideses võetud kasutusele saatekirja nn lühiID ehk täispika UUIDv7 lõpuosa, mis peaks tagama piisava unikaalsuse ja kasutusmugavuse (tippimise peale sobivate vastete jooksev väljafiltreerimine). Näiteks saatekirja identifikaatori `019c7a06-4e53-775b-a3fa-0130ff9ca437` lühi-ID-ks on `0130ff9ca437`.
