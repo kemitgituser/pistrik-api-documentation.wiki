@@ -40,7 +40,7 @@ Liidestuja tunneb [x-tee REST sõnumiprotokolli](https://github.com/nordic-insti
 
 PISTRIKuga liidestumiseks on mitmeid erinevaid viise:
 
-1. Veebipõhise **iseteeninduskeskkonna kasutamine** – PISTRIKusse sisseloginud kasutaja haldab andmeid PISTRIKus käsitsi ehk tegemist on nn tädiliidesega (alloleval joonisel kajastatud siniste joontega)
+1. Veebipõhise **iseteeninduskeskkonna kasutamine** – PISTRIKusse sisseloginud kasutaja haldab andmeid PISTRIKus käsitsi ehk tegemist on nn inimliidesega (alloleval joonisel kajastatud siniste joontega)
 2. Ettevõttesisese infosüsteemi **otseliidestamine PISTRIKuga** – ettevõttesisene infosüsteem liidestatakse otse x-tee vahendusel PISTRIKu API-ga (st PISTRIKu x-tee teenuseid tarbitakse otse liidestuva ettevõtte x-tee alamsüsteemist) (alloleval joonisel kajastatud roheliste joontega)
 3. Liidestumine **platvormiteenuse pakkuja infosüsteemi vahendusel** – platvormiteenuse pakkuja infosüsteemi sisestatud andmed edastab platvormiteenuse pakkuja x-tee kaudu PISTRIKusse (st PISTRIKu x-tee teenuseid tarbitakse platvormiteenuse pakkuja x-tee alamsüsteemist) (alloleval joonisel kajastatud pruunide joontega)
 

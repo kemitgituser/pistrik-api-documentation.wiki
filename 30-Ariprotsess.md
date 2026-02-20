@@ -88,3 +88,28 @@ Laev saab saatekirjal esineda vaid üleandjana ja vedajana. Ülejäänud liigid 
 - KOJV eraisikust üleandja ehk kodumajapidamisest pealevõtt
 - KOJV jur.isikust üleandja
 - KOJV jur.isikust jäätmearuandekohuslasest üleandja
+
+## Saatekirja number ehk unikaalne identifikaator (UUIDv7)
+
+Igal siseriiklikul jäätmeveo saatekirjal peab olema **unikaalne idetifikaator** ehk **saatekirja number**, mis võimaldab tagada:
+
+- **Jäätmeveo osapoolte vahelist koordineerimist** – jäätmete üleandja, vedaja ja vastuvõtja viitavad kõik samale dokumendile sama numbriga, seeläbi vältides võimaliku segadust ja halduskoormust suhtluses
+- **Jälgitavust ja kontrolli ning toimib tõendusmaterjalina** - iga veokord saab selge identifikaatori, mis seob konkreetse veo kindlate osapoolte, koguste ja jäätmeliikidega
+- **Dubleerimise ja pettuste vältimist** - unikaalne number takistab ühe ja sama saatekirja mitmekordset kasutamist erinevate vedude jaoks
+
+### Reeglid ja nõuded
+Saatekirja unikaalset identifikaatorit peab saama määrata saatekirja esmakordsel loomisel alliksüsteemis, st kui saatekiri luuakse algselt jäätmekäitleja süsteemis siis genereerib selle jäätmekäitleja süsteem, kui aga saatekiri luuakse algselt PISTRIKus siis genereeritakse identifikaator PISTRIKu poolt.
+
+Saatekirja identifikaator peab tagama ühe ja sama saatekirja üheselt identifitseerimise kõigis infosüsteemides. Näiteks võib saatekiri olla algselt loodud jäätmevedaja infosüsteemis, kust edastatakse andmed PISTRIKusse, millest omakorda pärib andmeid jäätmete vastuvõtja infosüsteem. Niisamuti võidakse saatekiri hoopis luua algselt PISTRIKus, kust neid andmeid pärib masinliidese vahendusel mõni saatekirjale kantud jäätmeveo osapool. Kõigis neis infosüsteemides peab saatekirja identifikaator olema sama.
+
+PISTRIK ei tohi muutuda globaalse unikaalsuse tagamise keskseks koordinaatoriks ehk süsteem milles saatekirjale identifikaator määratakse, et vältida olukordi, kus jäätmekäitlejate infosüsteemid ei saa saatekirju luua, kuna PISTRIKu masinliideses on tõrkeid vmt põhjustel.
+
+### Saatekirja identifikaatori tehnilise lahenduse valiku kaalutlus
+Ärireeglitest ja -vajadustest tulenevalt peab saatekirja identifikaator olema nn globaalselt unikaalne ning genereeritav ka väljaspool PISTRIKu infosüsteemi.
+
+Kalendriaastas koostatakse Eestis siseriiklike jäätmeveo saatekirju üle 100 000, seega peab saatekirja identifikaatori tehniline lahendus võimaldama andmete kiiret pärimist andmebaasides ehk olema hästi indektseeritav.
+
+Tehniline lahendus peab olema standardiseeritud ning kasutatav enamlevinud tehnoloogilistel platvormidel.
+
+
+> Eelnevaid vajadusi ja piiranguid arvesse võttes jõuti seisukohale, et saatekirja unikaalne identifikator peab põhinema: UUIDv7 ([RFC-9562](https://www.rfc-editor.org/rfc/rfc9562.html#uuidv7)).
