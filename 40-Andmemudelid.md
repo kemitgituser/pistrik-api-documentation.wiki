@@ -33,6 +33,6 @@ J채rgnevalt on p체체tud kirjeldada siseriiklike j채채tmeveo saatekirjade ja j채�
 **ToDo!:** Lisada saatekirja olekudiagramm
 
 
-## Platsitoimingute loogiline andmemudel
+## K채itlustoimingute loogiline andmemudel
 
-![Platsitoimingute loogiline andmemudel](images/waste-treatment-action-logical-data-model.png)
+![K채itlustoimingute loogiline andmemudel](images/waste-treatment-action-logical-data-model.png)

@@ -53,7 +53,7 @@ Seega x-tee andmevahetuses tugineb ligipääsuõiguste kontroll neljal elemendil
 
 ### Ligipääs PISTRIKu iseteeninduskeskkonnas
 
-PISTRIKu iseteeninduskeskkonna kaudu pääsevad endaga seotud andmete ligi vaid Eesti eID vahendiga autenditud kasutajad või eIDAS taristu kaudu EL-i liikmesriigis väljastatud kõrge turvalisuse tasemega eID vahendiga autenditud välismaalased. Autenditud kasutaja poolt sisselogimisel rollivaliku vaates valitud juriidiline isik (äriregistrikood) või füüsiline isik (isikukood) peab olema kantud saatekirjale jäätmeveo osapoolena või jäätmearuande platsitoiming peab olema seotud tema jäätmekäitluskohaga.
+PISTRIKu iseteeninduskeskkonna kaudu pääsevad endaga seotud andmete ligi vaid Eesti eID vahendiga autenditud kasutajad või eIDAS taristu kaudu EL-i liikmesriigis väljastatud kõrge turvalisuse tasemega eID vahendiga autenditud välismaalased. Autenditud kasutaja poolt sisselogimisel rollivaliku vaates valitud juriidiline isik (äriregistrikood) või füüsiline isik (isikukood) peab olema kantud saatekirjale jäätmeveo osapoolena või jäätmearuande käitlustoiming peab olema seotud tema jäätmekäitluskohaga.
 
 ## Jäätmeveo osapoolte liigid
 

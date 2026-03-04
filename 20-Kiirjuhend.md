@@ -54,7 +54,7 @@ HTTP 200
     "status": "OK"
 }
 ```
-Esimese päringu edukal teostamisel saab edasi liikuda PISTRIKu klassifikaatoreid ja aruandlusobjekte väljastavate päringute ning liidestuja konkreetsest vajadusest lähtuvalt vajalike teenuste saatekirjade ja platsitoimingute CRUD teenuste kasutuselevõtmisele.
+Esimese päringu edukal teostamisel saab edasi liikuda PISTRIKu klassifikaatoreid ja aruandlusobjekte väljastavate päringute ning liidestuja konkreetsest vajadusest lähtuvalt vajalike teenuste saatekirjade ja käitlustoimingute CRUD teenuste kasutuselevõtmisele.
 
 # Kõigi päringute ühised andmeväljad
 
