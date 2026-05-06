@@ -34,7 +34,7 @@ Lisaks eelpool nimetatud kolmele osapoolele täidab üks neist **saatekirja koos
 - **Alltöövõtjast vedaja** – isik, kes teostab jäätmete vedu saatekirjale kantud vedaja korraldusel
 - **Tellija (sh muu isik)** – isik, kes läbi saatekirjale kantud üleandja omab lugemisõigustes ligipääsu saatekirjale kantud andmetele analoogselt saatekirjale kantud üleandjale
 
-Seega kokku on 6 erinevat rolli, kusjuures vaid saatekirja koostaja omab õigust saatekirjal muudatusi teha. Lisaks juhul kui vastuvõtja erineb koostajast siis saab vastuvõtja saatekirjale lisada vastuvõtjaga seotud kaaluraporti ehk sisuliselt muuta teise isiku koostatud saatekirjal vastuvõetud jäätmete andmeid.
+Seega kokku on 6 erinevat rolli, kusjuures vaid saatekirja koostaja omab õigust saatekirjal muudatusi teha. Siiski vastuvõtja saab saatekirjale lisada vastuvõetud jäätmete kaaluraporti ka siis kui ta ise pole saatekirja koostaja, va juhul kui koostaja on kaaluraporti andmete muutmise lukustanud (BR-WN-045).
 
 Kuna saatekiri sisaldab ärisaladusena käsitletavaid andmeid siis saatekirjale kantud jäätmeveo osapooled omavad ligipääsu vaid enda kohta käivatele andmetele ja sellise jäätmeveo osapoole andmetele, kellega ta jäätmeveos otseselt kokku puutub (nt üleandja näeb enda ja vedaja andmeid, kuid ei näe vastuvõtja ja teiste üleandjate andmeid ning vastuvõtja näeb vedaja ja enda andmeid). Välja arvatud, kui koostaja on saatekirjal üleandja/vastuvõtja jäätmeveo osapoole andmetes eraldi märkinud andmed nähtavaks. Saatekirja koostaja pääseb ligi kõigile enda poolt koostatud saatekirja andmetele.
 
@@ -73,7 +73,7 @@ Laev saab saatekirjal esineda vaid üleandjana ja vedajana. Ülejäänud liigid 
 
 **Vabaturu jäätmevedu:**
 - Ettevõttesisene jäätmevedu
-- Juriidilist isikust üleandja, kes pole jäätmearuande kohuslane
+- Juriidilisest isikust üleandja, kes pole jäätmearuande kohuslane
 - Juriidilisest isikust üleandja, kelle pealelaadimiskoht on jäätmearuandekohuslane
 - Füüsilisest isikust üleandja
 - Füüsilisest isikust üleandja, kelle pealelaadimiskoht on jäätmearuandekohuslane
@@ -86,8 +86,8 @@ Laev saab saatekirjal esineda vaid üleandjana ja vedajana. Ülejäänud liigid 
 
 **KOJV jäätmevedu:**
 - KOJV eraisikust üleandja ehk kodumajapidamisest pealevõtt
-- KOJV jur.isikust üleandja
-- KOJV jur.isikust jäätmearuandekohuslasest üleandja
+- KOJV juriidilisest isikust üleandja
+- KOJV juriidilisest isikust jäätmearuandekohuslasest üleandja
 
 ## Saatekirja number ehk unikaalne identifikaator (UUIDv7)
 
@@ -102,12 +102,12 @@ Saatekirja unikaalset identifikaatorit peab saama määrata saatekirja esmakords
 
 Saatekirja identifikaator peab tagama ühe ja sama saatekirja üheselt identifitseerimise kõigis infosüsteemides. Näiteks võib saatekiri olla algselt loodud jäätmevedaja infosüsteemis, kust edastatakse andmed PISTRIKusse, millest omakorda pärib andmeid jäätmete vastuvõtja infosüsteem. Niisamuti võidakse saatekiri hoopis luua algselt PISTRIKus, kust neid andmeid pärib masinliidese vahendusel mõni saatekirjale kantud jäätmeveo osapool. Kõigis neis infosüsteemides peab saatekirja identifikaator olema sama.
 
-PISTRIK ei tohi muutuda globaalse unikaalsuse tagamise keskseks koordinaatoriks ehk süsteem milles saatekirjale identifikaator määratakse, et vältida olukordi, kus jäätmekäitlejate infosüsteemid ei saa saatekirju luua, kuna PISTRIKu masinliideses on tõrkeid vmt põhjustel.
+PISTRIK ei tohi muutuda globaalse unikaalsuse tagamise keskseks koordinaatoriks ehk süsteemiks milles saatekirjale määratakse identifikaator, et vältida olukordi, kus jäätmekäitlejate infosüsteemid ei saa saatekirju luua, kuna PISTRIKu masinliideses on tõrkeid vmt põhjustel.
 
 ### Saatekirja identifikaatori tehnilise lahenduse valiku kaalutlus
 Ärireeglitest ja -vajadustest tulenevalt peab saatekirja identifikaator olema nn globaalselt unikaalne ning genereeritav ka väljaspool PISTRIKu infosüsteemi.
 
-Kalendriaastas koostatakse Eestis siseriiklike jäätmeveo saatekirju üle 100 000, seega peab saatekirja identifikaatori tehniline lahendus võimaldama andmete kiiret pärimist andmebaasides ehk olema hästi indektseeritav.
+Kalendriaastas koostatakse Eestis siseriiklikke jäätmeveo saatekirju üle 100 000, seega peab saatekirja identifikaatori tehniline lahendus võimaldama andmete kiiret pärimist andmebaasides ehk olema hästi indektseeritav.
 
 Tehniline lahendus peab olema standardiseeritud ning kasutatav enamlevinud tehnoloogilistel platvormidel.
 
