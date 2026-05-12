@@ -10,13 +10,13 @@ PISTRIKu poolt pakutavad teenused on jaotatud loogilistesse gruppidesse:
 
 ![PISTRIKu API teenuste jagunemine gruppidesse](images/pistrik-api-folders.png)
 
-| **Kataloog**  | **Kirjeldus**                                                                                             |
-|-----------|-------------------------------------------------------------------------------------------------------|
-| **cls**       | PISTRIKus kasutatavad klassifikaatorid (nt jäätmenimistu, koguse määramise meetodid jne)              |
-| **registry**  | PISTRIKus kasutatavad jäätmearuandlusobjektid (nt jäätmekäitluskohad, laevad, KOJV veopiirkonnad jne) |
-| **balance**   | Jäätmearuandes kajastatavad käitlustoimingute REST teenused                                           |
-| **wastenote** | Siseriiklike jäätmeveo saatekirjade REST teenused                                                     |
-| **system**    | PISTRIKu ärifunktsionaalsusega otseselt mitte seotud REST teenused (nt /status)                       |
+| **Kataloog**  | **Kirjeldus**                                                                                            |
+|---------------|----------------------------------------------------------------------------------------------------------|
+| **cls**       | PISTRIKus kasutatavad klassifikaatorid (nt jäätmenimistu, koguse määramise meetodid jne)                 |
+| **registry**  | PISTRIKus kasutatavad jäätmearuandlusobjektid (nt jäätmekäitluskohad, laevad, KOJV veopiirkonnad jne)    |
+| **balance**   | Jäätmearuandes kajastatavad käitlustoimingute REST teenused                                              |
+| **wastenote** | Siseriiklike jäätmeveo saatekirjade REST teenused                                                        |
+| **system**    | PISTRIKu ärifunktsionaalsusega otseselt mitte seotud REST teenused (nt /status)                          |
 
 ## Teenuste OpenAPI kirjeldused
 Teenuste OpenAPI kirjelduste allalaadimisvõimalused on pikemalt lahti kirjutatud lehel: [OpenAPI kirjeldus](50-OpenAPI-kirjeldus)
@@ -27,4 +27,10 @@ PISTRIKu poolt pakutavate REST API üksikute teenuste detailsed kirjeldused koos
 PISTRIKu Postmani ressursid on avalikult kättesadavad 'workspace:' [https://www.postman.com/pistrik/pistrik-public/](https://www.postman.com/pistrik/pistrik-public/)
 
 Lisaks on Postmani `workspace` lingitud käesoleva GitHubi repoga, seega on kõik Postmani ressursid (sh muudatused) nähtavad ka käesolevas `GIT repos`[kemitgituser/pistrik-api-documentation repos](https://github.com/kemitgituser/pistrik-api-documentation)
-**ToDo!**
+
+## API andmeväljade kohustuslikkuse maatriks
+Siseriiklike saatekirjade ja käitlustoiminguteenuste loomise (CREATE) teenustes kasutatavate **andmeväljade kohustuslikkuse maatriks** ehk millised andmeväljad on kohustuslikud või vabatahtlikud on saadaval allalaadimiseks: 
+
+| **Versioon** | **Fail**                                                                          | **Muudatuse kirjeldus** |
+|--------------|-----------------------------------------------------------------------------------|-------------------------|
+| **v1.0**     | **[PISTRIK_API_andmevaljad_v1_0.xlsx](files/PISTRIK_API_andmevaljad_v1_0.xlsx)**  | Esimene versioon        |
