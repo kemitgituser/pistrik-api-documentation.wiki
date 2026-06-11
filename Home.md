@@ -18,7 +18,7 @@ Tulenevalt avaliku teabe seaduse [§ 43<sup>9</sup> lg 5](https://www.riigiteata
 
 # Eeltingimused
 
-API tarbijaks saavad hetkel olla vaid [Eesti äriregistris](https://ariregister.rik.ee/est) registreeritud era- ja avalikõiguslikud juriidilised isikud, kes on liitunud x-tee andmevahetuskihiga.
+API tarbijaks saavad hetkel olla vaid era- ja avalikõiguslikud juriidilised isikud, kes on liitunud Eesti x-tee andmevahetuskihiga.
 
 API kasutamiseks nn **otsetarbijana** (x-tee päringute algataja on x-teel tarbiva alamsüsteemi omanik) on tarvis:
 
