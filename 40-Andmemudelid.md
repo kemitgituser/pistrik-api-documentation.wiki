@@ -30,7 +30,7 @@ Järgnevalt on püütud kirjeldada siseriiklike jäätmeveo saatekirjade ja jä�
 ![Siseriikliku jäätmeveo saatekirja loogiline andmemudel](images/waste-note-logical-data-model.png)
 
 ## Siseriikliku jäätmeveo saatekirja olekumudel
-**ToDo!:** Lisada saatekirja olekudiagramm
+![Siseriikliku jäätmeveo saatekirja olekudiagramm](images/waste-note-state-diagram.png)
 
 
 ## Käitlustoimingute loogiline andmemudel
