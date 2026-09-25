@@ -115,7 +115,7 @@ Tehniline lahendus peab olema standardiseeritud ning kasutatav enamlevinud tehno
 
 #### Lisainfot UUIDv7 kohta
 
-- UUIDv7 ülevaade: https://uuidv7.org
+- UUIDv7 ülevaade: https://uuidv7.org/
 - RFC-9562: https://www.rfc-editor.org/rfc/rfc9562.html#uuidv7
 
 ### UUIDv7 puudus
