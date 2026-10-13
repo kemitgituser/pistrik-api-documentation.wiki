@@ -1,7 +1,7 @@
 # Ärireeglid ja nõuded
 Käesoleval lehel on toodud PISTRIKu süsteemi ärireeglid ja nõuded.
 Reeglite numeratsioonis on kasutatud nimetamiskonventsiooni vorminguga **BR-WN-NNN**, kus:
-* **BR** - _Business Rule/Reqirement_
+* **BR** - _Business Rule/Requirement_
 * **WN** - _Waste Note_ või **WR** - _Waste Report_
 * **NNN** - _järjekorranumber_
 Juhul kui reegel kohaldub nii saatekirjade kui ka jäätmearuandluse domeenidele siis kasutatakse grupi identifikaatorina **W**
