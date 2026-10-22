@@ -21,6 +21,7 @@ curl --location --globoff '{{baseUrl}}/api/v1/system/status' \
 --header 'X-Road-Id: {{randomUUID}}' \
 --header 'Accept: application/json'
 ```
+Sama päring [Postmanis](https://www.postman.com/pistrik/pistrik-public/http-example/29580731-339f62ef-a378-495e-8516-24dafbc462b2)
 
 **Näidisvastus otseliidestujana, kui süsteem töötab**
 
@@ -42,6 +43,7 @@ curl --location --globoff '{{baseUrl}}/api/v1/system/status' \
 --header 'X-Road-Represented-Party: {{xRoadRepresentedParty}}' \
 --header 'Accept: application/json'
 ```
+Sama päring [Postmanis](https://www.postman.com/pistrik/pistrik-public/http-example/29580731-def2f0bc-23d9-4382-8231-6dff1187d7b1)
 
 **Näidisvastus liidestumisel platvormiteenusepakkuja kaudu, kui süsteem töötab**
 
