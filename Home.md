@@ -20,6 +20,9 @@ Tulenevalt avaliku teabe seaduse [§ 43<sup>9</sup> lg 5](https://www.riigiteata
 
 API tarbijaks saavad hetkel olla vaid era- ja avalikõiguslikud juriidilised isikud, kes on liitunud Eesti x-tee andmevahetuskihiga.
 
+> [!IMPORTANT]
+> PISTRIKu API-ga liidestumist tuleb alustada TEST x-teel alamsüsteemi **ee-test/GOV/70008658/kotkas-pistrik** all publitseeritud teenuste kaudu, kuna antud alamsüsteemi teenused on suunatud vastu **pistrikkoolitus.envir.ee** keskkonda, millele on liidestujatel ligipääs (st PISTRIKu kasutajaliideses on võimalik API võtit genereerida ja kontrollida andmevahetuse toimimises). DEV x-teel alamsüsteemi **ee-dev**/GOV/70008658/kotkas-pistrik all publitseeritud teenused on ette nähtud PISTRIKu enda arendustööde jaoks ja neile liidestujatele ligipääsu ei võimaldata, kuna kasutajaliides pole välisvõrgust kättesaadav.
+
 API kasutamiseks nn **otsetarbijana** (x-tee päringute algataja on x-teel tarbiva alamsüsteemi omanik) on tarvis:
 
 - X-tee [liikmelisus](https://abi.ria.ee/xtee/x-tee-kasutusele-votmiseks) ja x-tee turvaserver (osta [teenusena](https://abi.ria.ee/xtee/majutatud-turvaserver) või [paigaldada ise](https://abi.ria.ee/xtee/turvaserveri-kasutusele-votmine))
