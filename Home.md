@@ -4,7 +4,7 @@
 
 Eesti jäätmeinfosüsteem (edaspidi PISTRIK) koondab endas Eesti **siseriiklike jäätmeveo saatekirju** ja jäätmekäitluskohtades teostatavate **taaskasutamis- ja kõrvaldamistoimingute** andmeid. PISTRIKus saavad jäätmeveo osapooled vaadata ja koostada siseriiklike jäätmeveo saatekirju ning jäätmekäitlejad näidata jäätmekäitlustegevuste andmeid (kõnekeeles tuntud ka kui platsitoimingud) jäätmearuandes.
 
-PISTRIKu API (edaspidi API) on **x-teel** tarbitav [RESTful API](https://en.wikipedia.org/wiki/REST), mis võimaldab masinliidese kaudu vahetada andmeid jäätmeinfosüsteemiga PISTRIK. Andmete vahetamise (nii päringud kui vastused) vorminguna on kasutusel JSON ([RFC 8259](https://datatracker.ietf.org/doc/html/rfc8259)). Andmevahetus x-tee liikmete vahel toimub x-tee REST sõnumiprotokolliga ([Message Protocol for REST](https://docs.x-tee.ee/Protocols/pr-rest_x-road_message_protocol_for_rest.html)). PISTRIKu REST API on TEST x-teel publitseeritud alamsüsteemi `ee-test/GOV/70008658/kotkas-pistrik` all `xroadservice` nimena.
+PISTRIKu API (edaspidi API) on **x-teel** tarbitav [RESTful API](https://en.wikipedia.org/wiki/REST), mis võimaldab masinliidese kaudu vahetada andmeid jäätmeinfosüsteemiga PISTRIK. Andmete vahetamise (nii päringud kui vastused) vorminguna on kasutusel JSON ([RFC 8259](https://datatracker.ietf.org/doc/html/rfc8259)). Andmevahetus x-tee liikmete vahel toimub x-tee REST sõnumiprotokolliga ([Message Protocol for REST](https://docs.x-tee.ee/Protocols/pr-rest_x-road_message_protocol_for_rest.html)). PISTRIKu REST API on TEST x-teel publitseeritud alamsüsteemi `ee-test/GOV/70009540/kotkas-pistrik` all `xroadservice` nimena.
 
 API pakub PISTRIKu veebipõhises iseteeninduskeskkonnas (https://pistrikkoolitus.envir.ee) autenditud ja autoriseeritud kasutajale pakutava funktsionaalsusele analoogset võimalust PISTRIKusse sisestatavate andmetega lisamise, vaatamise, muutmise ja kustutamise (nn [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete)) toimingute teostamiseks masinliidese kaudu, näiteks:
 
@@ -21,19 +21,19 @@ Tulenevalt avaliku teabe seaduse [§ 43<sup>9</sup> lg 5](https://www.riigiteata
 API tarbijaks saavad hetkel olla vaid era- ja avalikõiguslikud juriidilised isikud, kes on liitunud Eesti x-tee andmevahetuskihiga.
 
 > [!IMPORTANT]
-> PISTRIKu API-ga liidestumist tuleb alustada TEST x-teel alamsüsteemi **ee-test/GOV/70008658/kotkas-pistrik** all publitseeritud teenuste kaudu, kuna antud alamsüsteemi teenused on suunatud vastu **pistrikkoolitus.envir.ee** keskkonda, millele on liidestujatel ligipääs (st PISTRIKu kasutajaliideses on võimalik API võtit genereerida ja kontrollida andmevahetuse toimimises). DEV x-teel alamsüsteemi **ee-dev**/GOV/70008658/kotkas-pistrik all publitseeritud teenused on ette nähtud PISTRIKu enda arendustööde jaoks ja neile liidestujatele ligipääsu ei võimaldata, kuna kasutajaliides pole välisvõrgust kättesaadav.
+> PISTRIKu API-ga liidestumist tuleb alustada TEST x-teel alamsüsteemi **ee-test/GOV/70009540/kotkas-pistrik** all publitseeritud teenuste kaudu, kuna antud alamsüsteemi teenused on suunatud vastu **pistrikkoolitus.envir.ee** keskkonda, millele on liidestujatel ligipääs (st PISTRIKu kasutajaliideses on võimalik API võtit genereerida ja kontrollida andmevahetuse toimimises). DEV x-teel alamsüsteemi **ee-dev**/GOV/70009540/kotkas-pistrik all publitseeritud teenused on ette nähtud PISTRIKu enda arendustööde jaoks ja neile liidestujatele ligipääsu ei võimaldata, kuna kasutajaliides pole välisvõrgust kättesaadav.
 
 API kasutamiseks nn **otsetarbijana** (x-tee päringute algataja on x-teel tarbiva alamsüsteemi omanik) on tarvis:
 
 - X-tee [liikmelisus](https://abi.ria.ee/xtee/x-tee-kasutusele-votmiseks) ja x-tee turvaserver (osta [teenusena](https://abi.ria.ee/xtee/majutatud-turvaserver) või [paigaldada ise](https://abi.ria.ee/xtee/turvaserveri-kasutusele-votmine))
-- Keskkonnaameti x-tee turvaserveris peavad PISTRIKu poolt [pakutavad x-tee teenused](https://www.x-tee.ee/et/service-catalog/xroadservice/services/430631582/70008658/kotkas-pistrik/EE-TEST/-) (`ee-test/70008658/kotkas-pistrik/xroadservice`) olema tarbimiseks avatud (ligipääsuõigust saab kontrollida X-tee metadata listMethods päring). Teenuse avamist saab taotleda x-tee.ee iseteeninduskeskkonna kaudu.
+- Keskkonnaagentuuri x-tee turvaserveris peavad PISTRIKu poolt [pakutavad x-tee teenused](https://www.x-tee.ee/et/service-catalog/xroadservice/services/532726525/70009540/kotkas-pistrik/EE-TEST/-) (`ee-test/70009540/kotkas-pistrik/xroadservice`) olema tarbimiseks avatud (ligipääsuõigust saab kontrollida X-tee metadata listMethods päring). Teenuse avamist saab taotleda x-tee.ee iseteeninduskeskkonna kaudu.
 - API võti – genereeritav PISTRIKu iseteeninduskeskkonnas
 
 PISTRIKu APIga andmevahetuseks nn **platvormiteenuse pakkuja vahendusel** (x-teel PISTRIKuga andmevahetus toimub platvormiteenuse pakkuja alamsüsteemi kaudu) on tarvis:
 
 Platvormiteenuse pakkujalt:
 - X-tee [liikmelisus](https://abi.ria.ee/xtee/x-tee-kasutusele-votmiseks) ja x-tee turvaserver (osta [teenusena](https://abi.ria.ee/xtee/majutatud-turvaserver) või [paigaldada ise](https://abi.ria.ee/xtee/turvaserveri-kasutusele-votmine))
-- Keskkonnaameti x-tee turvaserveris peavad PISTRIKu poolt pakutavad x-tee teenused[](https://www.x-tee.ee/et/service-catalog/xroadservice/services/430631582/70008658/kotkas-pistrik/EE-TEST/-) olema tarbimiseks avatud platvormiteenuse pakkuja alamsüsteemile
+- Keskkonnaagentuuri x-tee turvaserveris peavad PISTRIKu poolt pakutavad x-tee teenused[](https://www.x-tee.ee/et/service-catalog/xroadservice/services/532726525/70009540/kotkas-pistrik/EE-TEST/-) olema tarbimiseks avatud platvormiteenuse pakkuja alamsüsteemile
 - Platvormiteenuse pakkuja on liidestanud oma infosüsteemi PISTRIKu x-tee API-ga
 - API võti - platvormiteenuse pakkuja klient on PISTRIKu iseteeninduskeskkonnas genereerinud platvormiteenuse pakkuja ja endaga seotud API võtme
 

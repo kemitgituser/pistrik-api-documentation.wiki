@@ -1,8 +1,8 @@
 # API teenuste OpenAPI kirjeldus
 
-API teenused on publitseeritud x-teel Keskkonnaameti alamsüsteemi "**[kotkas-pistrik](https://www.x-tee.ee/et/service-catalog/xroadservice/services/436420201/70008658/kotkas-pistrik/EE-TEST/-)**" all. 
+API teenused on publitseeritud x-teel Keskkonnaagentuuri alamsüsteemi "**[kotkas-pistrik](https://www.x-tee.ee/et/service-catalog/xroadservice/services/532726525/70009540/kotkas-pistrik/EE-TEST/-)**" all. 
 
-Liidestumiseks tasub hetkel kasutada TEST x-tee teenuseid: `ee-test/GOV/70008658/kotkas-pistrik/xroadservice/`
+Liidestumiseks tasub hetkel kasutada TEST x-tee teenuseid: `ee-test/GOV/70009540/kotkas-pistrik/xroadservice/`
 > [!IMPORTANT]
 > Toodangu keskkonna teenused on plaanis publitseerida 2026.a. IV kvartalis.
 
@@ -12,7 +12,7 @@ Teenusekirjeldust on võimalik kätte saada kolmel viisil, mis on kirjeldatud al
 
 ## OpenAPI kirjelduse allalaadimine x-tee kataloogist
 
-API masinloetava OpenAPI kirjelduse saab alla laadida x-tee kataloogist "[Teenuse WSDL/OpenAPI](https://www.x-tee.ee/et/service-catalog/xroadservice/services/436406616/70008658/kotkas-pistrik/EE-TEST/-)" sektsioonist.
+API masinloetava OpenAPI kirjelduse saab alla laadida x-tee kataloogist "[Teenuse WSDL/OpenAPI](https://www.x-tee.ee/et/service-catalog/xroadservice/services/532726525/70009540/kotkas-pistrik/EE-TEST/-)" sektsioonist.
 
 ![X-tee kataloogist OpenAPI kirjelduse allalaadimine](images/xroad-openapi-description.png)
 
@@ -29,7 +29,7 @@ curl --location --globoff '{{consumerSecurityServerUrl}}/{{restProtocolVersion}}
 ### Metadata getOpenAPI näidispäring
 
 ```bash
-curl --location 'https://example-consumer-security-server.ee/r1/ee-test/GOV/70008658/kotkas-pistrik/getOpenAPI?serviceCode=xroadservice' \
+curl --location 'https://example-consumer-security-server.ee/r1/ee-test/GOV/70009540/kotkas-pistrik/getOpenAPI?serviceCode=xroadservice' \
 --header 'X-Road-Client: ee-test/GOV/70008658/pistrik-client'
 ```
 

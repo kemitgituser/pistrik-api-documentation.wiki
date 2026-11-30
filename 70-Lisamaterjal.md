@@ -11,7 +11,7 @@ curl --location --globoff '{{consumerSecurityServerUrl}}/{{restProtocolVersion}}
 ### Metadata allowedMethods näidispäring
 
 ```bash
-curl --location 'https://example-consumer-security-server.ee/r1/ee-test/GOV/70008658/kotkas-pistrik/allowedMethods' \
+curl --location 'https://example-consumer-security-server.ee/r1/ee-test/GOV/70009540/kotkas-pistrik/allowedMethods' \
 --header 'X-Road-Client: ee-test/GOV/70008658/pistrik-client'
 ```
 
@@ -22,7 +22,7 @@ curl --location 'https://example-consumer-security-server.ee/r1/ee-test/GOV/7000
   "service": [
     {
       "member_class": "GOV",
-      "member_code": "70008658",
+      "member_code": "70009540",
       "subsystem_code": "kotkas-pistrik",
       "service_code": "xroadservice",
       "endpoint_list": [

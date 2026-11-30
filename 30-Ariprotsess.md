@@ -42,7 +42,7 @@ Kuna saatekiri sisaldab ärisaladusena käsitletavaid andmeid siis saatekirjale 
 
 PISTRIKusse sissestatud andmetele pääseb x-tee API kaudu ligi see juriidiline isik, kelle poolt saadetud x-tee päringud täidavad mõlemad allolevad tingimused:
 
-1. Juriidiline isik saab x-teel päringuid teostada ja tema (või platvormiteenuse pakkuja) x-tee alamsüsteemile on PISTRIKu poolt pakutavad teenused KeA turvaserveris avatud ning
+1. Juriidiline isik saab x-teel päringuid teostada ja tema (või platvormiteenuse pakkuja) x-tee alamsüsteemile on PISTRIKu poolt pakutavad teenused KAUR-i turvaserveris avatud ning
 2. PISTRIKu iseteeninduskeskkonnas on genereeritud API võti mis on kehtiv ja mis lisatakse iga päringu päisesse
 
 Seega x-tee andmevahetuses tugineb ligipääsuõiguste kontroll neljal elemendil:
